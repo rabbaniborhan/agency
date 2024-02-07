@@ -2,16 +2,28 @@ import { createBrowserRouter } from "react-router-dom";
 import Main from "../Layout/Main";
 import Home from "../Pages/Home/Home/Home";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
+import Contact from "../Pages/Contact/Contact";
+import About from "../Pages/Home/About/About";
 
 export const router = createBrowserRouter([
     {
-      path: "/",
+      path: "",
       element: <Main/>,
       errorElement: <ErrorPage />,
       children:[
         {
             path:"/",
             element:<Home></Home>
+        },
+        {
+          path:"/contact",
+          element:<Contact isContact={true}/>
+
+        },
+        {
+          path:"/about",
+          element:<About/>
+
         }
       ]
     },
