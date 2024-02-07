@@ -3,6 +3,9 @@ import { useEffect, useState } from "react";
 import ThemeToggler from "./ThemeToggler";
 import menuData from './MenuData';
 import { Link, useLocation } from "react-router-dom";
+import darkImage from "../../../assets/logo-removebg-preview-samle.png"
+import img from "../../../assets/Untitled_design-removebg-previewcrop.png"
+ 
 
 const Header = () => {
   // Navbar toggle
@@ -47,27 +50,29 @@ const Header = () => {
       >
         <div className="container">
           <div className="relative -mx-4 flex items-center justify-between">
-            <div className="w-60 max-w-full px-4 xl:mr-12">
+            <div className="w-60  max-w-full px-4 xl:mr-12">
               <Link
                 href="/"
-                className={`header-logo block w-full ${
+                className={`header-logo  flex items-center w-full ${
                   sticky ? "py-5 lg:py-2" : "py-8"
                 } `}
               >
-                {/* <img
-                  src="/images/logo/logo-2.svg"
+                <img
+                  src={img}
                   alt="logo"
-                  width={140}
-                  height={30}
-                  className="w-full dark:hidden"
+                  width={50}
+                  height={20}
+                  className=" dark:hidden"
                 />
                 <img
-                  src="/images/logo/logo.svg"
+                  src={darkImage}
                   alt="logo"
-                  width={140}
-                  height={30}
-                  className="hidden w-full dark:block"
-                /> */}
+                  width={50}
+                  height={20}
+                  className="hidden dark:block"
+                  
+                />
+                <div className="text-xl pl-1 font-bold"><span>Clas</span><span className="text-[#f8a01c]">Meet</span></div> 
               </Link>
             </div>
             <div className="flex w-full items-center justify-between px-4">
@@ -156,11 +161,13 @@ const Header = () => {
                   </ul>
                 </nav>
               </div>
-              <div className="flex items-center justify-end pr-10 xl:pr-24">
+              <div className="flex items-center justify-end pr-6">
               
                 <div>
                   <ThemeToggler />
                 </div>
+                <button className=" bg-[#f8a01c]  py-2 px-3 rounded">Let's Talk</button>
+                {/* <button type="button" className="py-2 px-5 w-32 h-12 text-[#f8a01c] overflow-hidden shadow-lg border-[#f8a01c] before:block before:absolute before:translate-x-[90%] before:inset-0 before:bg-[#f8a01c] before:hover:translate-x-0 before:duration-300 before:rounded-s-full before:-z-10 after:-z-10 after:rounded-e-full after:duration-300 after:hover:translate-x-0 after:block after:absolute after:-translate-x-[90%] after:inset-0  after:bg-[#f8a01c] relative inline-block hover:text-white">Submit</button> */}
               </div>
             </div>
           </div>
