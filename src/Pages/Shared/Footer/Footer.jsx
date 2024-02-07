@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 
 const Footer = () => {
+  const currentYear = new Date().getFullYear();
   return (
     <footer
       className="wow fadeInUp dark:bg-gray-dark relative z-10 bg-white pt-16 md:pt-20 lg:pt-24"
@@ -380,11 +381,8 @@ const Footer = () => {
       </div>
       <div className="h-px w-full bg-gradient-to-r from-transparent via-[#D2D8E183] to-transparent dark:via-[#959CB183]"></div>
       <div className="py-8 dark:bg-[#16215b]">
-        <p className="text-center text-base text-body-color dark:text-white">
-          Template by UIdeck and{" "}
-          <a href="https://nextjstemplates.com" rel="nofollow noopener">
-            Next.js Templates
-          </a>
+        <p className="text-center flex items-center justify-center text-base text-body-color dark:text-white">
+        &copy; {currentYear} <div className="font-semibold text-lg pl-2"><span>Clas</span><span className="text-[#f8a01c]">Meet</span></div>
         </p>
       </div>
     </footer>
