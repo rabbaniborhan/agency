@@ -6,7 +6,7 @@ import AboutSectionOne from "./AnotherAbout";
 const About = () => {
   return (
     <>
-      <section className="py-16 dark:bg-[#0b113a] md:py-20 lg:py-28">
+      <section id="about" className="py-16 dark:bg-[#0b113a] md:py-20 lg:py-28">
         <div className="container">
           <SectionTitle
             title="Our Services"
@@ -14,7 +14,7 @@ const About = () => {
             center
           />
 
-          <div className="grid grid-cols-1 gap-x-8 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-x-12 gap-y-20 md:grid-cols-2 lg:grid-cols-3">
             {featuresData.map((feature) => (
               <SingleFeature key={feature.id} feature={feature} />
             ))}

@@ -33,7 +33,7 @@ const featuresData = [
     ),
     title: "UI/UX Design",
     paragraph:
-      "We provide high-quality UI/UX design services using Figma for wireframes and design.",
+      "We provide high-quality product UI/UX design services using Figma and PSD for wireframes and design...",
   },
   {
     id: 3,

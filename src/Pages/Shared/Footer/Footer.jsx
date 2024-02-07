@@ -382,7 +382,7 @@ const Footer = () => {
       <div className="h-px w-full bg-gradient-to-r from-transparent via-[#D2D8E183] to-transparent dark:via-[#959CB183]"></div>
       <div className="py-8 dark:bg-[#16215b]">
         <p className="text-center flex items-center justify-center text-base text-body-color dark:text-white">
-        &copy; {currentYear} <div className="font-semibold text-lg pl-2"><span>Clas</span><span className="text-[#f8a01c]">Meet</span></div>
+        Copyright &copy; {currentYear} || All rights reserved by<div className="font-semibold text-lg pl-2"><span>Clas</span><span className="text-[#f8a01c]">Meet</span></div>
         </p>
       </div>
     </footer>
