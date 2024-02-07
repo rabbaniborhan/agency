@@ -11,7 +11,7 @@ const Home = () => {
       <About></About>
       <Reviews/>
       <Pricing/>
-      <div className="bg-[#0b113a]" >
+      <div className="dark:bg-[#0b113a]" >
         <Contact isContact={false} />
       </div>
     </div>
