@@ -1,11 +1,11 @@
-// import PageHeader from "../../Components/PageHeader";
+import PageHeader from "../../Components/PageHeader";
 import Process from "./Process";
 import Tools from "./Tools";
 
 const SingleService = () => {
   return (
     <div>
-      {/* <PageHeader /> */}
+      <PageHeader />
       <Process />
       <Tools />
     </div>
