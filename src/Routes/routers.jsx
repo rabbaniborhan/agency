@@ -4,27 +4,30 @@ import Home from "../Pages/Home/Home/Home";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import Contact from "../Pages/Contact/Contact";
 import About from "../Pages/Home/About/About";
+import SingleService from "../Pages/SingleService/SingleService";
 
 export const router = createBrowserRouter([
-    {
-      path: "",
-      element: <Main/>,
-      errorElement: <ErrorPage />,
-      children:[
-        {
-            path:"/",
-            element:<Home></Home>
-        },
-        {
-          path:"/contact",
-          element:<Contact isContact={true}/>
-
-        },
-        {
-          path:"/about",
-          element:<About/>
-
-        }
-      ]
-    },
-  ]);
+  {
+    path: "",
+    element: <Main />,
+    errorElement: <ErrorPage />,
+    children: [
+      {
+        path: "/",
+        element: <Home></Home>,
+      },
+      {
+        path: "/contact",
+        element: <Contact isContact={true} />,
+      },
+      {
+        path: "/about",
+        element: <About />,
+      },
+      {
+        path: "/service-details/:id",
+        element: <SingleService />,
+      },
+    ],
+  },
+]);
