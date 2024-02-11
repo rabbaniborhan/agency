@@ -10,7 +10,7 @@ const menuData = [
   {
   
     id: 4,
-    title: "Pages",
+    title: "Services",
     newTab: false,
     submenu: [
       {
