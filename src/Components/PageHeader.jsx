@@ -5,7 +5,7 @@ const PageHeader = () => {
 
   return (
     <div>
-      <div className="relative">
+      <div className="relative ">
         {theme === "dark" ? (
           <img
             src="https://images.unsplash.com/photo-1576267423445-b2e0074d68a4?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80"
@@ -13,9 +13,9 @@ const PageHeader = () => {
             alt=""
           />
         ) : null}
-        <div className="relative bg-white dark:bg-[#090e34] dark:bg-opacity-90 bg-opacity-90">
+        <div className="relative py-14 bg-white dark:bg-[#090e34] dark:bg-opacity-90 bg-opacity-90">
           <svg
-            className="absolute inset-x-0 -bottom-1 text-black dark:text-white"
+            className="absolute inset-x-0 -bottom-1 text-[#f0f2f9] dark:text-primary"
             viewBox="0 0 1160 163"
           >
             <path
@@ -27,11 +27,11 @@ const PageHeader = () => {
             <div className="flex flex-col items-center justify-between xl:flex-row">
               <div className="mb-12 w-full max-w-xl xl:mb-0 xl:w-7/12 xl:pr-16">
                 <h2 className="mb-6 max-w-lg font-sans text-3xl font-bold tracking-tight text-black dark:text-white sm:text-7xl sm:leading-none">
-                  Fundraising easier than ever
+                  Ideation & Strategy
                 </h2>
                 <p className="mb-4 max-w-xl text-base text-black dark:text-gray-200 md:text-lg">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt
-                  laudantium rem molestiae.
+                  Our team specializes in helping startups ideate and develop
+                  strategies to turn their ideas into successful businesses.
                 </p>
                 <a
                   href="/"

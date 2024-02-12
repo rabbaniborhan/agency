@@ -5,6 +5,8 @@ import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import Contact from "../Pages/Contact/Contact";
 import About from "../Pages/Home/About/About";
 import SingleService from "../Pages/SingleService/SingleService";
+import Portfolio from "../Pages/portfolio/Portfolio";
+import PortfolioDetails from "../Pages/PortfolioDetails/PortfolioDetails";
 
 export const router = createBrowserRouter([
   {
@@ -27,6 +29,14 @@ export const router = createBrowserRouter([
       {
         path: "/service-details/:id",
         element: <SingleService />,
+      },
+      {
+        path: "portfolio",
+        element: <Portfolio />,
+      },
+      {
+        path: "portfolio-details/:id",
+        element: <PortfolioDetails />,
       },
     ],
   },

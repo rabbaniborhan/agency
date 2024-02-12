@@ -1,13 +1,14 @@
-// import PageHeader from "../../Components/PageHeader";
+import PageHeader from "../../Components/PageHeader";
 import Process from "./Process";
 import Tools from "./Tools";
 
 const SingleService = () => {
   return (
     <div>
-      {/* <PageHeader /> */}
+      <PageHeader />
       <Process />
-      <Tools />
+      <Tools
+        title="Tools We Use" className='px-40'/>
     </div>
   );
 };
