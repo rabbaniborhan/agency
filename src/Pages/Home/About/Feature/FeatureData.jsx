@@ -18,7 +18,7 @@ const featuresData = [
     ),
     title: "Ideation & Strategy",
     paragraph:
-      "Our team specializes in helping startups ideate and develop strategies to turn their ideas into....",
+      "Transforming startup dreams into thriving businesses, our expert team excels in ideation and strategic development, paving the way for entrepreneurial success.",
   },
   {
     id: 2,
@@ -33,7 +33,7 @@ const featuresData = [
     ),
     title: "UI/UX Design",
     paragraph:
-      "We provide high-quality product UI/UX design services using Figma and PSD for wireframes and design...",
+      "Elevate user experiences with our top-tier UI/UX design services, crafted meticulously using Figma for seamless wireframes and stunning designs.",
   },
   {
     id: 3,
@@ -51,7 +51,7 @@ const featuresData = [
     ),
     title: "Web Development",
     paragraph:
-      "Our team specializes in building top-quality web applications using modern web technologies...",
+      "Crafting exceptional web applications, we excel in modern technologies including Next.js/React.js, Tailwind CSS, MongoDB, and Node.js for unparalleled digital experiences.",
   },
   {
     id: 4,
@@ -70,7 +70,7 @@ const featuresData = [
     ),
     title: "App Development",
     paragraph:
-      "Our team specializes in building high-quality mobile applications using modern technologies like...",
+      "Unlocking mobile potential, we specialize in high-quality app development, harnessing modern tech like React Native and Node.js for seamless user experiences.",
   },
   {
     id: 5,
@@ -85,7 +85,7 @@ const featuresData = [
     ),
     title: "Product Development",
     paragraph:
-      "Our team specializes in product development and uses modern technologies like CAD modeling,...",
+      "Leading product development, we harness modern tech like embedded systems and prototyping to create high-quality hardware solutions tailored to your needs.",
   },
   {
     id: 6,
