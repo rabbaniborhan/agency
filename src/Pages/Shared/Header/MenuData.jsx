@@ -1,5 +1,3 @@
-
-
 const menuData = [
   {
     id: 1,
@@ -8,7 +6,6 @@ const menuData = [
     newTab: false,
   },
   {
-  
     id: 4,
     title: "Services",
     newTab: false,
@@ -59,8 +56,8 @@ const menuData = [
   },
   {
     id: 33,
-    title: "Blog",
-    path: "/blog",
+    title: "Portfolio",
+    path: "/portfolio",
     newTab: false,
   },
   {
@@ -69,6 +66,5 @@ const menuData = [
     path: "/contact",
     newTab: false,
   },
- 
 ];
 export default menuData;

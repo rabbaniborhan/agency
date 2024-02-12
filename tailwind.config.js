@@ -48,7 +48,8 @@ module.exports = {
         stroke: "#E3E8EF",
         "stroke-dark": "#353943",
         "bg-color-dark": "#171C28",
-        secondary:'#f8a01c'
+        secondary:'#f8a01c',
+        bg:'#f0f2f9'
       },
 
       boxShadow: {
