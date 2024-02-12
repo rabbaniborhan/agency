@@ -6,11 +6,11 @@ import AboutSectionOne from "./AnotherAbout";
 const About = () => {
   return (
     <>
-      <section id="about" className="py-16 dark:bg-[#0b113a] md:py-20 lg:py-28">
+      <section id="about" className="py-16 dark:bg-[#0b113a] bg-bg md:py-20 lg:py-28">
         <div className="container">
           <SectionTitle
             title="Our Services"
-            paragraph="We specialize in providing innovative solutions and services tailored to meet diverse needs and challenges, ensuring optimal outcomes for our clients."
+            paragraph="Empowering success through tailored solutions. Innovative services address diverse challenges, delivering transformative outcomes for unparalleled client satisfaction and growth."
             center
           />
 
