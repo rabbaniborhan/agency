@@ -7,7 +7,7 @@ function FrameworkIntegration({ icon, name }) {
         className="my-6 grid h-20 w-20 object-contain"
         alt={name}
       />
-      <span className="text-blue-gray-900   opacity-0 absolute bottom-0 left-0 right-0 bg-white dark:bg-transparent p-2 text-center transition-opacity duration-300 pointer-events-none  group-hover:opacity-100 ">
+      <span className="text-blue-gray-900   opacity-0 absolute bottom-0 left-0 right-0  dark:bg-transparent p-2 text-center transition-opacity duration-300 pointer-events-none  group-hover:opacity-100 ">
         {name}
       </span>
     </div>
@@ -34,11 +34,11 @@ const frameworks = [
 ];
 
 // App component
-function Tools() {
+function Tools({ title, className }) {
   return (
-    <div className="sm:px-32 bg-[#f0f2f9] dark:bg-primary">
-      <h1 className="text-6xl font-bold leading-tight dark:text-gray-300">
-        Tools We Use
+    <div className={` bg-[#f0f2f9] dark:bg-primary ${className}`}>
+      <h1 className="text-gray-800 dark:text-white lg:text-4xl text-3xl font-extrabold leading-9">
+        {title}
       </h1>
       <div className="grid sm:grid-cols-5  py-10 gap-4">
         {frameworks.map((framework, index) => (
