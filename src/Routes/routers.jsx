@@ -1,12 +1,12 @@
 import { createBrowserRouter } from "react-router-dom";
 import Main from "../Layout/Main";
-import Home from "../Pages/Home/Home/Home";
-import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import Contact from "../Pages/Contact/Contact";
+import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import About from "../Pages/Home/About/About";
-import SingleService from "../Pages/SingleService/SingleService";
-import Portfolio from "../Pages/portfolio/Portfolio";
+import Home from "../Pages/Home/Home/Home";
+import Portfolio from "../Pages/Portfolio/Portfolio";
 import PortfolioDetails from "../Pages/PortfolioDetails/PortfolioDetails";
+import SingleService from "../Pages/SingleService/SingleService";
 
 export const router = createBrowserRouter([
   {
@@ -29,7 +29,9 @@ export const router = createBrowserRouter([
       {
         path: "/service-details/:id",
         loader: () =>
-          import("../../public/serviceData.json").then((module) => module.default),
+          import("../../public/serviceData.json").then(
+            (module) => module.default
+          ),
         element: <SingleService />,
       },
       {
