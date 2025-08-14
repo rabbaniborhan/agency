@@ -13,7 +13,7 @@ const menuData = [
       {
         id: 41,
         title: "Ideation & Strategy",
-        path: "/service-details/ideation",
+        path: "/service-details/1",
         newTab: false,
       },
       {

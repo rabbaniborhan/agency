@@ -1,8 +1,7 @@
 import { useTheme } from "next-themes";
 
-
 const NewsLatterBox = () => {
-    const { theme } = useTheme();
+  const { theme } = useTheme();
 
   return (
     <div
@@ -21,13 +20,13 @@ const NewsLatterBox = () => {
           type="text"
           name="name"
           placeholder="Enter your name"
-          className="border-stroke dark:text-body-color-dark dark:shadow-two mb-4 w-full rounded-sm border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-none focus:border-[#f8a01c] dark:border-transparent dark:bg-[#242b51] dark:focus:border-[#f8a01c] dark:focus:shadow-none"
+          className="border-stroke dark:text-body-color-dark dark:shadow-two mb-4 w-full rounded-sm border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-none focus:border-[#f8a01c] dark:border-transparent dark:bg-[#0b113a] dark:focus:border-[#f8a01c] dark:focus:shadow-none"
         />
         <input
           type="email"
           name="email"
           placeholder="Enter your email"
-          className="border-stroke dark:text-body-color-dark dark:shadow-two mb-4 w-full rounded-sm border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-none focus:border-[#f8a01c] dark:border-transparent dark:bg-[#242b51] dark:focus:border-[#f8a01c] dark:focus:shadow-none"
+          className="border-stroke dark:text-body-color-dark dark:shadow-two mb-4 w-full rounded-sm border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-none focus:border-[#f8a01c] dark:border-transparent dark:bg-[#0b113a] dark:focus:border-[#f8a01c] dark:focus:shadow-none"
         />
         <input
           type="submit"

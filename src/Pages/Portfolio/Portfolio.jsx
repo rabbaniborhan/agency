@@ -98,7 +98,7 @@ const Portfolio = () => {
           </div>
           <div className="flex flex-wrap -mx-4">
             <PortfolioCard
-              ImageHref="https://i.ibb.co/64WfFPt/image-01.jpg"
+              ImageHref="https://res.cloudinary.com/dm7swxrr2/image/upload/v1755166644/branding_ppvl6x.jpg"
               category="Branding"
               title="Creative Agency"
               button="View Details"
@@ -106,7 +106,7 @@ const Portfolio = () => {
               showCard={showCard}
             />
             <PortfolioCard
-              ImageHref="https://i.ibb.co/PT7ghRs/image-06.jpg"
+              ImageHref="https://res.cloudinary.com/dm7swxrr2/image/upload/v1755166623/marketing_zamlyy.avif"
               category="marketing"
               title="Creative Agency"
               button="View Details"
@@ -114,7 +114,7 @@ const Portfolio = () => {
               showCard={showCard}
             />
             <PortfolioCard
-              ImageHref="https://i.ibb.co/vkt8C1P/image-02.jpg"
+              ImageHref="https://res.cloudinary.com/dm7swxrr2/image/upload/v1755166623/marketing_zamlyy.avif"
               category="marketing"
               title="Creative Agency"
               button="View Details"
@@ -122,7 +122,7 @@ const Portfolio = () => {
               showCard={showCard}
             />
             <PortfolioCard
-              ImageHref="https://i.ibb.co/3FKqS1G/image-03.jpg"
+              ImageHref="https://res.cloudinary.com/dm7swxrr2/image/upload/v1755166626/development_v3a8rc.jpg"
               category="Development"
               title="Creative Agency"
               button="View Details"
@@ -130,7 +130,7 @@ const Portfolio = () => {
               showCard={showCard}
             />
             <PortfolioCard
-              ImageHref="https://i.ibb.co/m6dq2fX/image-04.jpg"
+              ImageHref="https://res.cloudinary.com/dm7swxrr2/image/upload/v1755166623/design_z3uxeq.jpg"
               category="Design"
               title="Creative Agency"
               button="View Details"
@@ -138,7 +138,7 @@ const Portfolio = () => {
               showCard={showCard}
             />
             <PortfolioCard
-              ImageHref="https://i.ibb.co/mCPjBsH/image-05.jpg"
+              ImageHref="https://res.cloudinary.com/dm7swxrr2/image/upload/v1755166623/marketing_zamlyy.avif"
               category="Marketing"
               title="Creative Agency"
               button="View Details"

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Order Processing",
+    "short_description": "Efficient order processing system",
+    "sub_description": "Handle customer orders seamlessly",
+    "process_steps": [
+      {
+        "step_title": "Receive Order",
+        "step_description": "Receive and validate customer orders"
+      },
+      {
+        "step_title": "Process Payment",
+        "step_description": "Securely process payments and transactions"
+      },
+      {
+        "step_title": "Shipping",
+        "step_description": "Prepare and ship orders to customers"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Content Creation",
+    "short_description": "Create engaging and valuable content",
+    "sub_description": "Develop content for various platforms",
+    "process_steps": [
+      {
+        "step_title": "Research",
+        "step_description": "Conduct thorough research on the topic"
+      },
+      {
+        "step_title": "Create Draft",
+        "step_description": "Draft content based on research findings"
+      },
+      {
+        "step_title": "Edit and Finalize",
+        "step_description": "Edit content and finalize for publication"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Project Management",
+    "short_description": "Efficient project management workflow",
+    "sub_description": "Organize and oversee project tasks",
+    "process_steps": [
+      {
+        "step_title": "Define Scope",
+        "step_description": "Clearly define the scope of the project"
+      },
+      {
+        "step_title": "Assign Tasks",
+        "step_description": "Assign tasks to team members"
+      },
+      {
+        "step_title": "Monitor Progress",
+        "step_description": "Regularly monitor and update project progress"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Inventory Management",
+    "short_description": "Streamlined inventory control system",
+    "sub_description": "Optimize stock levels and reduce losses",
+    "process_steps": [
+      {
+        "step_title": "Track Inventory",
+        "step_description": "Regularly track and update inventory levels"
+      },
+      {
+        "step_title": "Order Restock",
+        "step_description": "Place orders for restocking low inventory items"
+      },
+      {
+        "step_title": "Audit",
+        "step_description": "Conduct periodic audits for accuracy"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Customer Support",
+    "short_description": "Effective customer support processes",
+    "sub_description": "Address customer queries and concerns",
+    "process_steps": [
+      {
+        "step_title": "Receive Inquiries",
+        "step_description": "Receive and log customer inquiries"
+      },
+      {
+        "step_title": "Resolution",
+        "step_description": "Provide timely and effective resolutions"
+      },
+      {
+        "step_title": "Feedback",
+        "step_description": "Gather feedback for continuous improvement"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Software Development",
+    "short_description": "Agile software development lifecycle",
+    "sub_description": "Create high-quality software products",
+    "process_steps": [
+      {
+        "step_title": "Requirements Analysis",
+        "step_description": "Analyze and define project requirements"
+      },
+      {
+        "step_title": "Coding",
+        "step_description": "Write, test, and debug code"
+      },
+      {
+        "step_title": "Deployment",
+        "step_description": "Deploy and release the software"
+      }
+    ]
+  }
+]

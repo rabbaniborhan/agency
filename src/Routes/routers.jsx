@@ -16,7 +16,7 @@ export const router = createBrowserRouter([
     children: [
       {
         path: "/",
-        element: <Home></Home>,
+        element: <Home />,
       },
       {
         path: "/contact",
@@ -28,14 +28,16 @@ export const router = createBrowserRouter([
       },
       {
         path: "/service-details/:id",
+        loader: () =>
+          import("../../public/serviceData.json").then((module) => module.default),
         element: <SingleService />,
       },
       {
-        path: "portfolio",
+        path: "/portfolio",
         element: <Portfolio />,
       },
       {
-        path: "portfolio-details/:id",
+        path: "/portfolio-details/:id",
         element: <PortfolioDetails />,
       },
     ],

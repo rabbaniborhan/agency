@@ -7,7 +7,7 @@ const checkIcon = (
 );
 
 const AboutSectionOne = () => {
-  const List = ({ text,description }) => (
+  const List = ({ text, description }) => (
     <div className="pt-8">
       <span className=" flex items-center text-lg font-semibold dark:text-white">
         <span className="mr-4 flex h-[30px] w-[30px] items-center justify-center rounded-md bg-primary bg-opacity-10 text-primary">

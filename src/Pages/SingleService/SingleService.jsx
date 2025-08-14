@@ -7,7 +7,7 @@ const SingleService = () => {
     <div>
       <PageHeader />
       <Process />
-      <Tools title="Tools We Use" className="px-40" />
+      <Tools title="Tools We Use" className="p-4" />
     </div>
   );
 };
